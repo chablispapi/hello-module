@@ -1,1 +1,0 @@
-savedcmd_hello.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/chablis.guest/kernel/linux-7.0.3/scripts/module.lds -o hello.ko hello.o hello.mod.o .module-common.o
